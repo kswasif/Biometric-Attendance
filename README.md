@@ -30,7 +30,7 @@ Allow TCP 87 in the Windows/Linux firewall of the PC running the app.
 ## Connect the devices
 
 On each AiFace device: **Menu → COMM → Cloud Server Setting** (ADMS), set *Server Address* to this PC's LAN IP,
-*Server Port* `87`, enable *Domain Name* off, and save. The device shows up under **Devices** on first contact
+*Server Port* `87`, turn *Domain Name* off, and save. The device shows up under **Devices** on first contact
 (auto-assigned when only one company exists, otherwise the super admin assigns it). Endpoints:
 
 | Endpoint | Purpose |
