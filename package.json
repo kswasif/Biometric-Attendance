@@ -1,0 +1,14 @@
+{
+  "name": "biometric-attendance",
+  "version": "1.0.0",
+  "description": "Subject-based college attendance for eSSL AiFace (ADMS push) devices",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "demo": "node --no-warnings scripts/seed-demo.js",
+    "simulate": "node scripts/simulate.js",
+    "test": "node --no-warnings --test test/*.test.js"
+  }
+}
