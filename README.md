@@ -43,6 +43,9 @@ On each AiFace device: **Menu → COMM → Cloud Server Setting** (ADMS), set *S
 Test without hardware: `node scripts/simulate.js DEVA001 localhost:87 9001@09:00 1001@09:05 1002@09:12`
 (PIN@HH:MM, today's date).
 
+`npm run build:demo` writes `demo/pulse-attendance-demo.html`: one file that runs this same server code in the
+browser (via sql.js) with sample data and a device simulator, for trying the app without installing anything.
+
 ## How attendance works
 
 * **Company → subjects.** Each company (college) has many departments, set up here as **subjects**. Each subject

@@ -32,7 +32,7 @@ const csvLink = (path) => { const u = path + (path.includes('?') ? '&' : '?') + 
 // ---------- modal & generic form ----------
 function modal(html, wide) {
   const m = $('#modal'); m.innerHTML = `<div class="card glow ${wide ? 'wide' : ''}">${html}</div>`; m.classList.remove('hidden');
-  m.onclick = (e) => e.target === m && closeModal();
+  m.onclick = (e) => { if (e.target === m) closeModal(); };
   return m.firstElementChild;
 }
 const closeModal = () => $('#modal').classList.add('hidden');
